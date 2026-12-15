@@ -6,7 +6,7 @@ category: Dessert
 cuisine: American
 rating:
 time:
-cover: "[[food/images/cookies.png]]"
+cover: "[[food/images/cookies-2026.png]]"
 ---
 # Christmas Cookie Recipes
 
