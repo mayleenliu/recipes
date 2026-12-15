@@ -96,7 +96,7 @@ Dough
 
 ### Notes
 
-For the December 2026 cookie boxes, I scaled this recipe up; exact multiplier not recorded. Smaller portions may bake faster.
+For the December 2026 cookie boxes, I scaled this recipe up 2x
 
 ---
 
@@ -104,9 +104,9 @@ For the December 2026 cookie boxes, I scaled this recipe up; exact multiplier no
 
 **Source:** https://www.kingarthurbaking.com/recipes/checkerboard-sables-recipe
 
-**Total time:** cover: minutes
+**Total time:** 242 minutes
 
-**Yield:** About 60 cookies
+**Yield:** About 30 cookies
 
 ### Ingredients
 
@@ -140,7 +140,7 @@ Assembly
 
 ### Notes
 
-Use a ruler and sharp knife for even squares.
+Use a ruler and sharp knife for even squares. Chill between cut and stacks
 
 ---
 
@@ -148,7 +148,7 @@ Use a ruler and sharp knife for even squares.
 
 **Source:** https://sallysbakingaddiction.com/peppermint-mocha-cookies/
 
-**Total time:** cover: minutes
+**Total time:** cover: 210 minutes
 
 **Yield:** 20–22 cookies
 
@@ -181,7 +181,7 @@ Decoration
 
 ### Notes
 
-Freeze uncoated dough portions for later baking.
+Freeze uncoated dough portions for later baking
 
 ---
 
@@ -218,7 +218,7 @@ Coating
 
 ### Notes
 
-Coat just before baking if preparing dough ahead.
+Coat just before baking if preparing dough ahead
 
 ---
 
@@ -245,7 +245,7 @@ Dough
 - [ ] 2 teaspoons vanilla extract
 
 Filling
-- [ ] Mini marshmallows, frozen solid (5 per cookie)
+- [ ] Mini marshmallows, frozen solid (3 per cookie)
 
 Coating
 - [ ] 1/4 cup granulated sugar (50 g)
@@ -260,7 +260,6 @@ Coating
 
 ### Notes
 
-Source: Vaughn Vreeland, NYT Cooking; checked against a reproduced recipe. Freeze uncoated portions for later.
 
 ---
 
@@ -268,7 +267,7 @@ Source: Vaughn Vreeland, NYT Cooking; checked against a reproduced recipe. Freez
 
 **Source:** https://preppykitchen.com/gingerbread-men/
 
-**Total time:** cover: minutes
+**Total time:** 290 minutes
 
 **Yield:** Varies with cutter size
 
@@ -338,8 +337,7 @@ Dough
 5. Bake 9–13 minutes until edges are golden. Cool on a rack; centers firm as they cool.
 
 ### Notes
-
-Source: Melissa Clark, NYT Cooking; checked against a reproduced recipe.
+Baked this one for longer than recipe called for
 
 ---
 
@@ -347,9 +345,9 @@ Source: Melissa Clark, NYT Cooking; checked against a reproduced recipe.
 
 **Source:** https://www.kingarthurbaking.com/recipes/chocolate-crinkle-cookies-recipe
 
-**Total time:** cover: minutes
+**Total time:** 200 minutes
 
-**Yield:** About 72 small cookies
+**Yield:** About 36 cookies
 
 ### Ingredients
 
@@ -375,7 +373,7 @@ Coating
 
 ### Notes
 
-Coat immediately before baking. The original recipe uses powdered sugar only.
+Coat immediately before baking
 
 ---
 
@@ -414,7 +412,7 @@ Coating
 
 ### Notes
 
-Source: Yossy Arefi, NYT Cooking; checked against a reproduced recipe. Smaller cookies may bake faster.
+Careful not to overbake
 
 ---
 
@@ -461,15 +459,13 @@ Frosting
 
 ### Notes
 
-Replaces chewy pumpkin cookies in the 2026 assortment. Avoid stacking frosted cookies.
-
 ---
 
 ## Chocolate Chip Cookies
 
 **Source:** https://joyfoodsunshine.com/the-most-amazing-chocolate-chip-cookies/
 
-**Total time:** cover: minutes
+**Total time:** 30 minutes
 
 **Yield:** 36 cookies
 
@@ -496,6 +492,5 @@ Dough
 
 ### Notes
 
-December 2026: baked 24 cookies for the first weekend and reserved extra dough for the following weekend.
 
 #dessert
